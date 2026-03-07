@@ -68,7 +68,7 @@ python notebooks/wandb_analysis.py --section 2.6
 # 7. §2.9  Weight Init Symmetry
 python notebooks/wandb_analysis.py --section 2.9
 
-# 8. §1.1/§1.2  Train best model (update flags from your sweep results)
+# 8. §1.1/§1.2  Train best model 
 python src/train.py \
     -d mnist -e 15 -b 64 -l cross_entropy \
     -o rmsprop -lr 0.001 -wd 0.0001 \
@@ -106,5 +106,5 @@ python notebooks/wandb_analysis.py --section 2.10
 | `-sz` / `--hidden_size` | `128 128 128` | Neurons per layer |
 | `-a` / `--activation` | `relu` | `sigmoid`, `tanh`, `relu` |
 | `-w_i` / `--weight_init` | `xavier` | `random`, `xavier` |
-| `-w_p` / `--wandb_project` | `da6401-assignment1` | W&B Project ID (**new §1.2**) |
+| `-w_p` / `--wandb_project` | `da6401-assignment1` | W&B Project ID  |
 | `--model_path` | `src/best_model.npy` | Load/save path |
